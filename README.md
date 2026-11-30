@@ -1,5 +1,3 @@
-# draw-research-figures
-面向科研论文的高质量图表绘制
 # Draw Research Figures
 
 **面向科研论文的高质量图表设计、绘制与审查 Skill**  
